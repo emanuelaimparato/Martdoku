@@ -1,0 +1,30 @@
+{
+ "name": "Operazione Laurea",
+ "short_name": "Laurea",
+ "lang": "it",
+ "description": "Tre piantine, un po' di indizi e una sorpresa alla fine.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#e8eeef",
+ "theme_color": "#16233a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
